@@ -1,8 +1,8 @@
 # CSE 310 - Sprint Time Log
 
-Name:
+Name: Kyler Edwards
 
-Sprint #:
+Sprint #: 4
 
 ## Instructions
 
@@ -26,6 +26,14 @@ The expected minimum amount of time each Sprint for each category is as follows:
 
 |Date      |Start Time|Category|Description                                 |Total Minutes|
 |----------|----------|:------:|--------------------------------------------|:-----------:|
+|     11/02     |    9:00      |  TP      |        Classwork                                    |    60         |
+|     11/04     |    9      |    Tp    |       Classwork                                     |    60         |
+|     11/06     |    9      |      TP  |                Classwork                            |      60       |
+|     11/09     |    9      |   TP     |                         Classwork                   |        60     |
+|     11/11     |     9     |    TP    |       Classwork                                     |          60   |
+|     11/13     |      9    |     TP   |                Classwork                            |     60        |
+|     11/03     |     8:30     |   IM     |             Starting module                               |      60       |
+|    11/28      |     6:00     |   IM     |            Finishing module                                |    180         |
 |          |          |        |                                            |             |
 |          |          |        |                                            |             |
 |          |          |        |                                            |             |
@@ -39,7 +47,7 @@ _Note: Add more rows as needed._
 
 |Categroy                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
-|IM - Individual Module         |                          |
-|TP - Team Project              |                          |
-|MTG - Class Meetings           |                          |
-|**TOTAL**                      |                          |
+|IM - Individual Module         |            4:00              |
+|TP - Team Project              |            6:00              |
+|MTG - Class Meetings           |            0              |
+|**TOTAL**                      |             10:00             |
