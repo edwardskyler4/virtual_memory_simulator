@@ -14,6 +14,8 @@ The project will meet the following requirements:
 6. Implement FIFO page replacement when all frames are occupied.
 7. Report statistics including page faults, page hits, evictions, and total memory accesses.
 
+Video Demo: [Rust Virtual Memory Simulator Demo and Code Walkthrough](https://youtu.be/muyf31LWjP4)
+
 ## Instructions for Build and Use
 
 Steps to build and/or run the software:
